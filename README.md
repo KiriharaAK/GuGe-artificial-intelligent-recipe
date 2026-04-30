@@ -1,4 +1,4 @@
-# 谷鸽智能菜谱（Gugu Recipe AI）
+# 谷鸽智能菜谱（GuGe AI Recipe）
 
 ## 一、项目简介
 
